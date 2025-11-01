@@ -1,0 +1,7 @@
+{
+  "title": "Блок \"Парковка\" список",
+  "sort": "900",
+  "templates": [
+    "template.html"
+  ]
+}

@@ -1,0 +1,9 @@
+.sp-block-my_text {background:#fff;border:1px solid #dfe3e9;border-radius:8px;padding:16px}
+.sp-block-my_text-row{margin-bottom:12px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.sp-block-my_text-label{font-size:12px;font-weight:600;color:#444}
+.sp-block-my_text-input{width:100%;box-sizing:border-box;border:1px solid #c8ccd4;border-radius:6px;padding:8px 10px}
+.sp-mtexts-list{display:grid;gap:10px}
+.sp-mtext-item{border:1px solid #e4e7ee;border-radius:6px;padding:10px;background:#fafbfe}
+.sp-mtext-value{width:100%;min-height:90px;resize:vertical;border:1px solid #c8ccd4;border-radius:6px;padding:8px 10px;box-sizing:border-box;background:#fff}
+.sp-btn-add-mtext,.sp-btn-del-mtext{background:#4a8bff;color:#fff;border:none;border-radius:4px;padding:6px 10px;font-size:12px;cursor:pointer}
+.sp-btn-del-mtext{background:#c73636;margin-top:6px}

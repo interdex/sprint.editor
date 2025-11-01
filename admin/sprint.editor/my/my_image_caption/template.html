@@ -1,0 +1,33 @@
+<div class="sp-block-my_image_caption">
+    <div class="sp-mic-card">
+        <div class="sp-mic-preview">
+            {{? it.img_src }}
+            <img src="{{=it.img_src}}" class="sp-mic-preview-img">
+            {{??}}
+            <div class="sp-mic-preview-empty">Нет изображения</div>
+            {{?}}
+        </div>
+
+        <div class="sp-mic-fields">
+            <div class="sp-mic-row">
+                <input type="file" class="sp-mic-file sp-img-file" accept="image/*">
+            </div>
+
+            <div class="sp-mic-row">
+                <label class="sp-mic-label">Заголовок под фото</label>
+                <input type="text"
+                       class="sp-mic-input sp-img-title"
+                       value="{{=it.img_title||''}}"
+                       placeholder="Открытие международного терминала">
+            </div>
+
+            <div class="sp-mic-row">
+                <label class="sp-mic-label">Источник / подпись</label>
+                <input type="text"
+                       class="sp-mic-input sp-img-credit"
+                       value="{{=it.img_credit||''}}"
+                       placeholder="© пресс-служба аэропорта Горно-Алтайск">
+            </div>
+        </div>
+    </div>
+</div>

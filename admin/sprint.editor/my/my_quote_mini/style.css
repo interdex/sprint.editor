@@ -1,0 +1,5 @@
+.sp-block-my_quote{border:1px solid #dcdcdc;border-radius:4px;background:#fff;padding:16px;margin-bottom:16px}
+.sp-row{margin-bottom:12px}
+.sp-label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.sp-input{width:100%;box-sizing:border-box;border:1px solid #ccc;border-radius:3px;padding:8px;font-size:14px}
+.sp-quote-text{min-height:100px;resize:vertical}

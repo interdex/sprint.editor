@@ -1,0 +1,26 @@
+<div class="sp-block-my_text">
+    <div class="sp-block-my_text-row">
+        <label class="sp-block-my_text-label">Заголовок</label>
+        <input type="text" class="sp-block-my_text-input sp-title" value="{{=it.title||''}}" placeholder="Введите заголовок">
+    </div>
+
+    <div class="sp-block-my_text-row sp-block-my_text-head">
+        <span class="sp-block-my_text-label">Текстовые блоки</span>
+        <button type="button" class="sp-btn-add-mtext">Добавить блок</button>
+    </div>
+
+    <div class="sp-mtexts-list">
+        {{~it.items :val:i}}
+        <div class="sp-mtext-item">
+            <textarea class="sp-mtext-value" placeholder="Текст">{{=val||''}}</textarea>
+            <button type="button" class="sp-btn-del-mtext">Удалить</button>
+        </div>
+        {{~}}
+        {{? (!it.items || it.items.length===0) }}
+        <div class="sp-mtext-item">
+            <textarea class="sp-mtext-value" placeholder="Текст"></textarea>
+            <button type="button" class="sp-btn-del-mtext">Удалить</button>
+        </div>
+        {{?}}
+    </div>
+</div>

@@ -1,0 +1,39 @@
+<div class="sp-block-my_prking_list">
+    <div class="sp-parking-top">
+        <label class="sp-block-my_prking_list-label">Текст над списком</label>
+        <textarea class="sp-parking-toptext" placeholder="На территории аэропорта...">{{=it.top_text||''}}</textarea>
+    </div>
+    <div class="sp-block-my_prking_list-head-top">
+        <button type="button" class="sp-btn-add-parking">Добавить позицию</button>
+    </div>
+    <div class="sp-parking-list">
+        {{~it.items :item:i}}
+        <div class="sp-parking-item">
+            <div class="sp-parking-item-title">Позиция {{=i+1}}</div>
+            <div class="sp-parking-item-top">
+                <div class="sp-parking-num-wrap">
+                    <label class="sp-block-my_prking_list-label">Номер</label>
+                    <input type="text" class="sp-block-my_prking_list-input sp-parking-num" value="{{=item.num||''}}" placeholder="1 или P1">
+                </div>
+                <label class="sp-parking-green-wrap">
+                    <input type="checkbox" class="sp-parking-green" {{?item.is_green}}checked{{?}}>
+                    Заливка
+                </label>
+                <button type="button" class="sp-btn-del-parking">Удалить</button>
+            </div>
+            <div class="sp-parking-field">
+                <label class="sp-block-my_prking_list-label">Заголовок</label>
+                <input type="text" class="sp-block-my_prking_list-input sp-parking-caption" value="{{=item.title||''}}" placeholder="Посадка и высадка пассажиров">
+            </div>
+            <div class="sp-parking-field">
+                <label class="sp-block-my_prking_list-label">Описание</label>
+                <textarea class="sp-parking-textarea sp-parking-desc" placeholder="Бесплатно в течение 15 минут">{{=item.desc||''}}</textarea>
+            </div>
+            <div class="sp-parking-field">
+                <label class="sp-block-my_prking_list-label">Дополнительно</label>
+                <textarea class="sp-parking-textarea sp-parking-addition" placeholder="За превышение лимита...">{{=item.addition||''}}</textarea>
+            </div>
+        </div>
+        {{~}}
+    </div>
+</div>
